@@ -1,0 +1,20 @@
+book-management/
+├── backend/
+│   ├── server.js
+│   ├── package.json
+│   ├── .env
+│   ├── models/
+│   │   └── Book.js
+│   └── routes/
+│       └── books.js
+└── frontend/
+    ├── package.json
+    ├── public/
+    └── src/
+        ├── App.js
+        ├── api.js
+        ├── components/
+        │   ├── AddBookForm.js
+        │   ├── BookList.js
+        │   └── EditBookModal.js
+        └── index.js
